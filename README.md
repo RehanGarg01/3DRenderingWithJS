@@ -4,6 +4,10 @@ This is just a recreational project, aimed at learning with fun.
 
 A simple JavaScript project that renders 3D objects using HTML5 Canvas.
 
+## ScreenShots
+<img width="593" height="881" alt="image" src="https://github.com/user-attachments/assets/676edf57-b1f3-4444-9de0-cef64390fba7" />
+
+
 ## Features
 - 3D point projection
 - Wireframe rendering
@@ -21,3 +25,5 @@ A simple JavaScript project that renders 3D objects using HTML5 Canvas.
 
 ## Author
 Rehan Garg
+
+
