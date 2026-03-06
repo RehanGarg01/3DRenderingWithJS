@@ -23,6 +23,14 @@ A simple JavaScript project that renders 3D objects using HTML5 Canvas.
 1. Clone the repository
 2. Open `projection.html` in your browser
 
+## Acknowledgement
+
+This project was created for learning purposes by following a YouTube tutorial.
+
+Tutorial by: TsCoding
+Video: https://www.youtube.com/watch?v=qjWkNZ0SXfo&pp=ygUbdHNjb2RpbmcgY3JlYWluZyBwcm9qZWN0aW9u
+Repo: [formula](https://github.com/tsoding/formula)
+The implementation and code structure are largely based on the tutorial, and I used it to understand 3D projection and canvas rendering.
 ## Author
 Rehan Garg
 
